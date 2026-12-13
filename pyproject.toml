@@ -34,7 +34,7 @@ tracking = ["mlflow>=3.10.0,<4"]
 tiga = "tiga.cli:main"
 
 [project.urls]
-Repository = "https://github.com/matalino12/TIGA"
+Repository = "https://github.com/jonaslimniatis2/Tigda"
 
 [build-system]
 requires = ["setuptools>=77"]
